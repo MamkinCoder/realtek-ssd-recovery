@@ -32,6 +32,42 @@ Exit 0 means the selected fields match, 1 means they differ and 2 means invalid 
 
 ## Package identification
 
-The archived package was `RTS5766DL_BICS5_SANDISK_VC400622_SSDMP_3.3.0.0_20260206.7z`. Its SHA-256 was `afaa42ec854583110d57cb640e86c96ec077658e672a166f9228257a2045cc08`.
+[Original ITHO catalog entry](https://flash.itho.cn/MPTool/Realtek/RTS5766/RTS5766DL_BICS5_SANDISK_VC400622_SSDMP_3_3_0_0_20260206--62d7352ebec15c63) · SSDMP **3.3.0.0** · firmware **VC400622** · package date **2026-02-06**
 
-Our measured NAND ID was `45 3E 98 03 76 64 08 1E`. The bundled 512 GB presets we examined ended in `16`. Capacity alone was insufficient for selecting a profile.
+The catalog is a third-party listing. If the link is unavailable, search for the full filename. The tool and firmware are not bundled here.
+
+```text
+RTS5766DL_BICS5_SANDISK_VC400622_SSDMP_3.3.0.0_20260206.7z
+```
+
+SHA-256 of the original compressed archive
+
+```text
+afaa42ec854583110d57cb640e86c96ec077658e672a166f9228257a2045cc08
+```
+
+Before extracting, run one of these commands in the download directory. Compare all 64 hexadecimal characters, ignoring case. A match identifies the bytes we tested. It does not establish hardware compatibility or publisher authenticity.
+
+**PowerShell**
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\RTS5766DL_BICS5_SANDISK_VC400622_SSDMP_3.3.0.0_20260206.7z
+```
+
+**Linux**
+
+```sh
+sha256sum RTS5766DL_BICS5_SANDISK_VC400622_SSDMP_3.3.0.0_20260206.7z
+```
+
+## Check compatibility and save a configuration
+
+**If you need the data, stop here.** SSDMP is a manufacturing tool. Starting a production run can erase the drive. The steps below stop at configuration review.
+
+1. Identify the target by physical slot, model and serial. Our ADATA SX6000PNP reported PCI ID `10ec:5765`. The archive name says RTS5766DL. Neither identifier alone establishes the NAND type.
+2. On the isolated test drive, use **Auto Detect** and save the result as a new INI. Keep the original presets unchanged. Our detection reported `SDUNEIAMA-064GCE` (`SBI5`), four channels, two chip enables, two planes and 512 GB.
+3. Match all eight NAND ID bytes against `nand_support_list.ini`. Our ID was `45 3E 98 03 76 64 08 1E`. The bundled 512 GB presets we examined ended in `16`. Stop on a mismatch. Do not edit an ID to force a match.
+4. Check `timing_driving.ini` for the detected vendor number. For `0x04165014` at `FR_CLK_MODE=16`, we found `Flash270` with `PackageCount=2` and `Flash271` with `PackageCount=4`. Auto Detect produced termination values matching the latter even though we saw two packages. We could not independently confirm how SSDMP interprets that field.
+5. If you already have an extracted 4,096-byte binary profile, use the [offline comparison](#compare-an-existing-local-profile) above. A saved text INI cannot be compared as a binary profile.
+
+The older SSV5 package detected our NAND but failed at Generate Config with a NAND type mismatch. The VC400622 package also encountered LLF Init failures. The [successful repair](../success-story/README.md) required separate controller diagnostics and a targeted boot-record change. We have no verified SSDMP-only repair procedure.

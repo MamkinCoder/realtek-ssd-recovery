@@ -1,0 +1,19 @@
+{
+  "slot": "0000:04:00.0",
+  "width": "4",
+  "ids": [
+    "0x10ec",
+    "0x5765"
+  ],
+  "controller": "nvme0",
+  "model": "Realtek_nvme",
+  "firmware": "VC400622",
+  "driver": "live",
+  "namespace_bytes": {
+    "nvme0n1": 512110190592
+  },
+  "system_disk": "nvme1n1",
+  "kernel_warnings": [
+    "Ignoring bogus Namespace Identifiers"
+  ]
+}

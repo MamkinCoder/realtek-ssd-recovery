@@ -1,0 +1,126 @@
+trial,observed_markers,terminal_prefix,error_type
+F-02,snapshot boot,,RuntimeError
+F-03,snapshot boot,,
+F-04-read,unclassified,,
+F-04,snapshot boot,,
+F-06,snapshot boot,,
+F-07,snapshot boot,,
+F-09,snapshot boot,,RuntimeError
+F-100,unclassified,,RuntimeError
+F-101,submitted,,OSError
+F-102,snapshot boot,,
+F-103,init snapshot boot,,
+F-104,submitted idle,00640000,
+F-105,unclassified,,
+F-11,init snapshot boot,,
+F-111,snapshot boot,,
+F-112,staged,,
+F-113,snapshot boot,,
+F-114,unclassified,,
+F-115,capture,,
+F-116,unclassified,,
+F-117,snapshot boot,,
+F-118,capture,,
+F-12,submitted,,OSError
+F-120,capture,,
+F-121,capture,,
+F-122,capture,,
+F-123,unclassified,,
+F-124,capture,,
+F-125,capture,,
+F-126,capture,,
+F-128,staged,,
+F-129,snapshot boot,,
+F-1291,snapshot boot,,
+F-129b,snapshot boot,,
+F-129d,snapshot boot,,
+F-13,snapshot boot,,
+F-130,unclassified,,
+F-131,capture,,
+F-133,snapshot boot,,
+F-134,capture,,
+F-135,unclassified,,
+F-1351,capture,,
+F-1352,capture,,
+F-1353,capture,,
+F-136,unclassified,,
+F-137,snapshot boot,,
+F-138,unclassified,,
+F-139,snapshot boot,,
+F-14,init snapshot boot,,
+F-140,capture,,
+F-141,capture,,
+F-142,capture,,
+F-143,capture,,
+F-144,unclassified,,
+F-146-1,unclassified,,
+F-146,unclassified,,
+F-147,unclassified,,
+F-148,unclassified,,
+F-149-read,readback,,
+F-149-write,readback,,
+F-15,submitted,,OSError
+F-150,unclassified,,
+F-151,unclassified,,
+F-152,unclassified,,
+F-16,snapshot boot,,
+F-17,init snapshot boot,,
+F-18,submitted,,OSError
+F-19,snapshot boot,,
+F-20,init snapshot boot,,
+F-21,unclassified,,RuntimeError
+F-22,unclassified,,
+F-23,submitted,006410d6,RuntimeError
+F-24,unclassified,,
+F-25,unclassified,,
+F-26,snapshot boot,,
+F-27,snapshot boot,,
+F-29,snapshot boot,,RuntimeError
+F-31,init snapshot boot,,
+F-32,submitted idle,00640001,
+F-33,snapshot boot,,
+F-34,snapshot boot,,RuntimeError
+F-36,snapshot boot,,RuntimeError
+F-38,snapshot boot,,RuntimeError
+F-40,boot,,RuntimeError
+F-42,snapshot boot,,RuntimeError
+F-44,boot,,RuntimeError
+F-46,snapshot boot,,RuntimeError
+F-48,boot,,RuntimeError
+F-50,snapshot boot,,RuntimeError
+F-52,boot,,RuntimeError
+F-54,snapshot boot,,
+F-56,snapshot boot,,
+F-57,init snapshot boot,,
+F-58,submitted idle,00640001,
+F-59,unclassified,,
+F-60,snapshot boot,,
+F-61,init snapshot boot,,
+F-62,submitted idle,00640000,
+F-63,unclassified,,
+F-64,snapshot boot,,
+F-65,init snapshot boot,,
+F-66,submitted idle,00640000,
+F-67,unclassified,,
+F-68,unclassified,,
+F-71,snapshot boot,,
+F-72,snapshot boot,,
+F-74,timeout,,
+F-76,snapshot boot,,
+F-77,snapshot boot,,RuntimeError
+F-79,snapshot boot,,RuntimeError
+F-81,snapshot boot,,
+F-82,snapshot boot,,RuntimeError
+F-84,snapshot boot,,
+F-86,unclassified,,
+F-87,unclassified,,
+F-88,snapshot boot,,
+F-89,snapshot boot,,
+F-91,snapshot boot,,
+F-93,unclassified,,
+F-94,unclassified,,
+F-95,snapshot boot,,
+F-96,snapshot boot,,
+F-97,init snapshot boot,,
+F-98,unclassified,,RuntimeError
+F-99,unclassified,,RuntimeError

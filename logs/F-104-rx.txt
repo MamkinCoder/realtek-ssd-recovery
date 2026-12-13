@@ -1,0 +1,91 @@
+00007e30 AUTO-CALIBRATION START, 0
+00007fdd [FC RX] OCD = 0(18ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+00007ff0 [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+00008011 [FC TX] OCD = 3(50ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000816e [FC TX] OCD = 3(50ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+00008179 [AUTO_TX_K] FC_OCD = 0  (0:50ohm 1:35ohm 2:25ohm 3:18ohm)
+000081e9 [FC TX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+000081f5 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+000083fc [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000854d [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=24 gap=18
+000085f0 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+00008647 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000884e [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+000089a1 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=25 gap=19
+00008a40 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+00008a97 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+00008c9e [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+00008df0 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=25 gap=19
+00008e8e [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+00008ee6 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+000090ed [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000923e [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=25 gap=19
+000092dc [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+00009334 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000953b [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000968a [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=25 gap=19
+00009728 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+00009780 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+00009987 [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+00009ad8 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=25 gap=19
+00009b7a [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+00009bd2 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+00009dd9 [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+00009f28 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=25 gap=19
+00009fca [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000a022 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000a229 [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000a378 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=25 gap=19
+0000a417 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000a46e [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000a676 [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000a7c8 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=25 gap=19
+0000a867 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000a8be [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000aac5 [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000ac18 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=25 gap=19
+0000acb7 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000ad0e [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000af15 [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000b066 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=24 gap=18
+0000b108 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000b160 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000b367 [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000b4b9 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=24 gap=18
+0000b558 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000b5af [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000b7b6 [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000b90a [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=24 gap=18
+0000b9ac [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000ba04 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000bc0b [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000bd5f [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=24 gap=18
+0000be02 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000be59 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000c060 [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000c1b6 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=24 gap=18
+0000c254 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000c2ac [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000c4b3 [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000c606 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=23 gap=17
+0000c6a8 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000c700 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000c907 [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000ca5c [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=23 gap=17
+0000cafb [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000cb52 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000cd59 [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000ceb1 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=23 gap=17
+0000cf53 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000cfab [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000d1b2 [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000d30a [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=23 gap=17
+0000d3ad [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000d404 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000d60b [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 16, 533MHz)
+0000d766 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=7 max=23 gap=17
+0000d803 [FC RX] OCD = 2(35ohm), DqsODT = 5(Dis), DqODT = 5(Dis)
+0000d85b [AUTO_RX_K] ------>NAND_OCD = 0 <-------(0:50ohm 1:35ohm 2:25ohm)
+0000d88b [-->>> AUTO_RX_K_FINAL_SET <<<--] NAND_OCD: Config_0x7ed = 2, NAND_OCD_Set_base_SPEC = 2
+0000d89c [-->>> AUTO_RX_K_FINAL_SET <<<--] FC_DQS_ODT_EN: Config_0x830 = 0xc0f, Config_0x834 = 0xc5, FC_DQS_ODT_For_Reg = 0xc5
+0000d8b2 [-->>> AUTO_RX_K_FINAL_SET <<<--] FC_DQ_ODT_EN: Config_0x844 = 0xc0f, Config_0x848 = 0xc5, FC_DQ_ODT_For_Reg = 0xc5

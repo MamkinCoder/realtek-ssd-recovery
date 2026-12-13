@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.bin
+*.ram
+*.o
+*.elf
+*.tar*
+*.log
+*.jsonl
+.env*
+build/
+firmware/sweep/results.csv

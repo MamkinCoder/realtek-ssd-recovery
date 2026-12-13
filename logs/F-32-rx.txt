@@ -1,0 +1,100 @@
+00008131 AUTO-CALIBRATION START, 0
+000082d0 [FC RX] OCD = 0(18ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+000082e4 [Nand Tx] OCD = 4, (FcMode = 2, Clock mode = 15, 400MHz)
+00008305 [FC TX] OCD = 3(50ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+00008463 [FC TX] OCD = 3(50ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+00008470 [AUTO_TX_K] FC_OCD = 0  (0:50ohm 1:35ohm 2:25ohm 3:18ohm)
+000084e0 [FC TX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+000084ec [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+000086f4 [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+00008712 SetFeature Fail,bank 0,FAddr=0x00000010
+0000885f [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=30 gap=26
+000088fc [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+00008955 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+00008b5d [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+00008b7b SetFeature Fail,bank 0,FAddr=0x00000010
+00008cc4 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=30 gap=26
+00008d60 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+00008db9 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+00008fc1 [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+00008fdf SetFeature Fail,bank 0,FAddr=0x00000010
+00009128 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=30 gap=26
+000091c4 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000921d [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+00009425 [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+00009442 SetFeature Fail,bank 0,FAddr=0x00000010
+0000958e [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=30 gap=26
+0000962b [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+00009684 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000988c [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+000098a9 SetFeature Fail,bank 0,FAddr=0x00000010
+000099f4 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=30 gap=26
+00009a91 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+00009aea [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+00009cf2 [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+00009d0f SetFeature Fail,bank 0,FAddr=0x00000010
+00009e57 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=30 gap=26
+00009ef3 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+00009f4c [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000a154 [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+0000a171 SetFeature Fail,bank 0,FAddr=0x00000010
+0000a2bc [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=30 gap=26
+0000a35a [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000a3b2 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000a5bb [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+0000a5d8 SetFeature Fail,bank 0,FAddr=0x00000010
+0000a724 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=30 gap=26
+0000a7c1 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000a81a [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000aa22 [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+0000aa3f SetFeature Fail,bank 0,FAddr=0x00000010
+0000ab8d [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=30 gap=26
+0000ac2a [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000ac83 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000ae8b [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+0000aea8 SetFeature Fail,bank 0,FAddr=0x00000010
+0000aff5 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=30 gap=26
+0000b093 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000b0eb [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000b2f4 [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+0000b311 SetFeature Fail,bank 0,FAddr=0x00000010
+0000b45e [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=30 gap=26
+0000b4f9 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000b552 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000b75a [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+0000b778 SetFeature Fail,bank 0,FAddr=0x00000010
+0000b8c9 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=30 gap=26
+0000b966 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000b9be [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000bbc7 [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+0000bbe4 SetFeature Fail,bank 0,FAddr=0x00000010
+0000bd34 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=30 gap=26
+0000bdd0 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000be28 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000c031 [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+0000c04e SetFeature Fail,bank 0,FAddr=0x00000010
+0000c19e [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=30 gap=26
+0000c23a [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000c293 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000c49b [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+0000c4b8 SetFeature Fail,bank 0,FAddr=0x00000010
+0000c60c [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=29 gap=25
+0000c6aa [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000c703 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000c90b [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+0000c929 SetFeature Fail,bank 0,FAddr=0x00000010
+0000ca7d [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=28 gap=24
+0000cb1c [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000cb75 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000cd7d [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+0000cd9a SetFeature Fail,bank 0,FAddr=0x00000010
+0000cef5 [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=28 gap=24
+0000cf95 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000cfed [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000d1f5 [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+0000d213 SetFeature Fail,bank 0,FAddr=0x00000010
+0000d37d [AUTO_RX_K]bank 0 CH0CE0 Thin_Delay min=5 max=28 gap=24
+0000d417 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000d470 [FC RX] OCD = 2(35ohm), DqsODT = 3(100ohm), DqODT = 3(100ohm)
+0000d678 [Nand Tx] OCD = 10, (FcMode = 2, Clock mode = 15, 400MHz)
+0000d695 SetFeature Fail,bank 0,FAddr=0x00000010

@@ -1,0 +1,20 @@
+Full SPI SHA-256: fd5d54e240efb9fbb78c643df76c2ceb3f2bb774708f210cbd8bb1af8ae73c2a
+condition inherited
+before (5, 150, 2208, 150, 1, 0)
+effective (5, 150, 2208, 150, 1, 0)
+  row fields [95232, 95232, 95232]; data length 2000, spare length 20
+bank=3 copy=186: descriptor_match=True, raw=00000000, return=000, spare=FFFFFFF2, consumer=0->1, pending=0
+  payload SHA-256 17060940db73e4fbd6f1aaf8a4de749b9c42b37bd7839cc9f1c42394992cf463, matching bytes 8192/8192, prefix 525453414e535344ec106557ec106557
+condition explicit mode 5
+before (5, 150, 2208, 150, 1, 0)
+effective (5, 150, 2208, 150, 1, 0)
+  row fields [1536, 1536, 1536]; data length 2000, spare length 20
+bank=1 copy=3: descriptor_match=True, raw=00000000, return=000, spare=FFFFFFF2, consumer=1->2, pending=0
+  payload SHA-256 36e56f4277f5472b0b24e8b48cef2e349cb662c2e38fcdfcbdae3897d9a89f28, matching bytes 8192/8192, prefix 525453414e535344ec106557ec106557
+condition explicit mode 3
+before (5, 150, 2208, 150, 1, 0)
+effective (3, 226, 2284, 226, 1, 0)
+  row fields [1536, 1536, 1536]; data length 2000, spare length 20
+bank=1 copy=3: descriptor_match=True, raw=00000442, return=00E, spare=FFFFFFF2, consumer=2->7, pending=0
+  payload SHA-256 e452c5be9b336d89bce924494f9674cf33cd0cf740f85be4d438fef9dc840242, matching bytes 1897/8192, prefix 525453414e535344ec106557ec106557
+Accepted candidates and current reference match: [(0, True), (1, True)]

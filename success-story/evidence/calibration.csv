@@ -1,0 +1,4 @@
+trial,MHz,profile,positive_windows,total,min,median,max,terminal_hex
+F-62,400,C3,4,20,-3,-3.0,27,00640000
+F-66,533,C3,20,20,17,20.0,21,00640000
+F-104,533,C5,20,20,17,18.0,19,00640000

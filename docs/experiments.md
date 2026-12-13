@@ -1,5 +1,7 @@
 # Experiment notebook
 
+[Troubleshooting](troubleshooting.md) · [Per-bank evidence](measurements.md) · [Verification checklist](verification.md)
+
 ## Where to start reading
 
 The key distinction is between a host command returning, the controller completing a task and NAND retaining data. Each needed its own observation. A timeout left the result unknown. We waited for the pending command and kernel reset to finish, then retrieved the retained ledger across a warm restart. We never retried an erase just because the host lost contact.

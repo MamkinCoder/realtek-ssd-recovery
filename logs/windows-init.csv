@@ -1,0 +1,8 @@
+observations,clock_mode,drive,different_fields,station,step,stage,code
+9,16,4,none,MP1,17,Llf Init,0x1440
+4,16,4,none,RDT,13,Llf Init,0x1440
+1,16,4,FR_NAND_ODT_CFG,RDT,17,Llf Init,0x1440
+4,16,4,none,RDT,17,Llf Init,0x1440
+1,16,2,FR_NAND_DRIVE,RDT,17,Llf Init,0x1440
+1,15,4,none,MP1,17,Llf Init,0x1440
+1,16,4,FR_PAD_DQS_ODT_CFG FR_PAD_DQ_RE_ODT_CFG FR_NAND_ODT_CFG,MP1,17,Llf Init,0x1440

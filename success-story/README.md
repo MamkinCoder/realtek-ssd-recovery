@@ -6,7 +6,7 @@ On the first successful boot, Linux called the repaired SSD `nvme0n1`. After we 
 
 At five locations spread across the drive, **every SHA-256 matched**.
 
-This is the story of how the owner and Codex got there. [Read the owner's prompts](prompts.md) or [jump to the evidence](#what-survived).
+This is the story of how the owner and Codex got there. [Read the owner's prompts](prompts.md) or [jump to the evidence](#5-what-survived).
 
 ## 1. We had a controller but no disk
 

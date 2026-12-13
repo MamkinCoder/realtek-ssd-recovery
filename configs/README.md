@@ -71,3 +71,9 @@ sha256sum RTS5766DL_BICS5_SANDISK_VC400622_SSDMP_3.3.0.0_20260206.7z
 5. If you already have an extracted 4,096-byte binary profile, use the [offline comparison](#compare-an-existing-local-profile) above. A saved text INI cannot be compared as a binary profile.
 
 The older SSV5 package detected our NAND but failed at Generate Config with a NAND type mismatch. The VC400622 package also encountered LLF Init failures. The [successful repair](../success-story/README.md) required separate controller diagnostics and a targeted boot-record change. We have no verified SSDMP-only repair procedure.
+
+## Timing comparisons
+
+The [nine differing fields](timing-differences.csv) and [nineteen changed bytes](timing-bytes.csv) describe the two C3 timing profiles in the same column order, 533 MHz followed by 400 MHz. The settings are measurements, not generic presets. [Why more than the clock changed](../docs/measurements.md)
+
+For a binary Windows log with interleaved profile copies, use [the offline profile reader](../docs/offline-tools.md) before comparing individual fields.

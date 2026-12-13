@@ -6,6 +6,8 @@ PROBES = ledger boot-record die-map-probe timing-probe full-context
 check: build/diag-test
 	./build/diag-test
 	python3 tools/linux/test_check.py
+	python3 tools/test_reports.py
+	python3 tools/test_evidence.py
 	python3 tools/verify.py
 
 build:

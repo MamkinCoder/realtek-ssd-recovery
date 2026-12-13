@@ -6,6 +6,26 @@ A repair notebook and diagnostic toolkit for a **512 GB ADATA SX6000PNP** with a
 
 > **If your files matter, stop before experimenting.** This project sacrificed the original data. Vendor commands can hang the controller, and the historical writer erases a NAND block. A matching model name or PCI ID alone cannot establish compatibility.
 
+## Find your symptom
+
+| What brought you here? | Start here |
+|---|---|
+| SSD missing from BIOS or Linux, empty NVMe list, 252 MiB RAW disk, JMicron Generic or REALTEK_RL6577 | [Triage by symptom and connection](docs/troubleshooting.md) |
+| SSDMP shows Tag info path invalid, Generate Config, 0x1440, 0x0004 or 0xff02 | [Errors by stage and misleading green passes](docs/ssdmp-errors.md) |
+| You have a Windows debug log, binary dump or config.bin | [Offline log, profile and mailbox tools](docs/offline-tools.md) |
+| You need the exact RTS5766DL BiCS5 package or NAND compatibility notes | [Version, checksum and configuration](configs/README.md#package-identification) |
+| You want the per-bank evidence or the Flash270 vs Flash304 differences | [Calibration measurements](docs/measurements.md) |
+| The SSD is back. Can you trust it? | [Verification checklist and limits](docs/verification.md) |
+
+**Already have logs?** Try these examples on our published traces before opening your own files.
+
+```sh
+python3 tools/log_report.py logs/F-32-rx.txt
+python3 tools/log_report.py logs/F-66-rx.txt
+```
+
+[Report a different drive or result](.github/ISSUE_TEMPLATE/drive-report.md). Do not share raw dumps or serial numbers.
+
 ## Start with identification
 
 These commands read operating-system inventory. They send no vendor commands.

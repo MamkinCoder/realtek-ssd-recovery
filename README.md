@@ -51,6 +51,8 @@ This runs a simulated C diagnostic, synthetic Linux inventory tests and a replay
 
 ## Explore the tools
 
+[SSDMP experiment settings](configs/README.md) include the three calibration inputs and the final boot profile as selected fields, plus an offline comparison tool.
+
 - [Linux probes](tools/linux/README.md) include C readers for the completion ledger, boot-record capture, bank map, timings and controller context.
 - [Controller diagnostics](firmware/diagnostics/) include C fixtures and MIPS assembly. [Sweep 607](firmware/sweep/) includes the on-controller loop and report decoder.
 - [Research sources](research/README.md) document how the record reader and writer were built. They depend on the exact hardware and local inputs.

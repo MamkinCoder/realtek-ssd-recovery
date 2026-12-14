@@ -63,6 +63,10 @@ With the test PC powered down and disconnected, the owner removed the ROM bridge
 
 We checked that the namespace was unused, opened it exclusively, wrote distinct 1 MiB patterns at 1, 128, 256, 384 and 475 GiB, flushed, and read them back with direct I/O. We saved expected hashes off-drive before writing. The owner switched off the PSU and confirmed the bridge was off. On [boot two](../logs/boot-2.json), we rechecked identity and used read-only access. [All five hashes matched again](evidence/retention.csv).
 
-The evidence supports a successful targeted boot-record repair. We didn't trace which copy startup consumed. We also didn't complete a new low-level format, test every sector or establish long-term endurance. Linux warned about bogus namespace identifiers on both boots. Keep independent backups.
+The evidence supports a successful targeted boot-record repair. We didn't trace which copy startup consumed. At that point we hadn't completed a new low-level format, tested every sector or established long-term endurance. Linux warned about bogus namespace identifiers on both boots. Keep independent backups.
 
 [Replay the published checks](../README.md#verify-the-evidence-offline) · [Technical notes](../docs/experiments.md)
+
+## 6. What happened during migration
+
+Two regions later failed to read. After rewriting them, we tried leaving 32.11 GB unallocated. The shorter checks passed, and a later full-capacity pass succeeded too. [See the exact partition boundaries, error history and limits of the evidence](../docs/capacity.md).

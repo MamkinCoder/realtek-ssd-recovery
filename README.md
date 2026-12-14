@@ -6,6 +6,8 @@ A repair notebook and diagnostic toolkit for a **512 GB ADATA SX6000PNP** with a
 
 > **If your files matter, stop before experimenting.** This project sacrificed the original data. Vendor commands can hang the controller, and the historical writer erases a NAND block. A matching model name or PCI ID alone cannot establish compatibility.
 
+**Reliability update** — Two regions failed during migration after the boot repair. [See the 480 GB experiment and the later full-drive pass](docs/capacity.md). SMART stayed at 320 even during repeated read failures.
+
 ## Find your symptom
 
 | What brought you here? | Start here |
